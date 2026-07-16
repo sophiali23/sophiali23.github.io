@@ -27,6 +27,7 @@ import Experience from "./components/home/Experience";
 import PagerDutyWork from "./pages/PagerDutyWork.jsx";
 import PagerDutyHackDays from "./pages/PagerDutyHackDays.jsx";
 import WattpadWork from "./pages/WattpadWork.jsx";
+import TIWork from "./pages/TIWork.jsx";
 
 const Home = React.forwardRef((props, ref) => {
   return (
@@ -105,6 +106,7 @@ const App = () => {
           <Route path="/pagerduty" element={<PagerDutyWork/>}/>
           <Route path="/pagerduty-hacks" element={<PagerDutyHackDays/>}/>
           <Route path="/wattpad" element={<WattpadWork/>}/>
+          <Route path="/ti" element={<TIWork/>}/>
         </Routes>
         {/* {false && <Route path="/blog" exact component={Blog} />}
         {false && <Route path="/blog/:id" component={BlogPost} />} */}

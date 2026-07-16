@@ -13,6 +13,7 @@ const WorkCard = ({ value }) => {
     projectUrl,
     url,
     path,
+    contributionsUrl
   } = value;
   return (
     <Col md={6}>
@@ -22,14 +23,14 @@ const WorkCard = ({ value }) => {
           <Card.Text>{(!subtitle) ? "" : subtitle || <Skeleton count={3} />} </Card.Text>
           <hr />
           <Card.Text>{(!description) ? "" : description || <Skeleton count={3} />} </Card.Text>
-          <CardButtons buttonText={buttonText} projectUrl={projectUrl} url={url} path={path} />
+          <CardButtons buttonText={buttonText} projectUrl={projectUrl} url={url} contributionsUrl={contributionsUrl} path={path} />
         </Card.Body>
       </Card>
     </Col>
   );
 };
 
-const CardButtons = ({ projectUrl, url, path }) => {
+const CardButtons = ({ projectUrl, url, contributionsUrl, path }) => {
   return (
     <div className="d-grid gap-2 d-md-block">
       {projectUrl && 
@@ -46,6 +47,14 @@ const CardButtons = ({ projectUrl, url, path }) => {
           className="btn btn-outline-secondary mx-2"
         >
           Read More
+        </a>
+      }
+      {contributionsUrl &&
+        <a
+          href={contributionsUrl}
+          className="btn btn-outline-secondary mx-2"
+        >
+          View Contributions
         </a>
       }
       {path && <Link to={path} className="btn btn-outline-secondary mx-2">Read More</Link>}

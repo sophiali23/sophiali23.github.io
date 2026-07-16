@@ -7,6 +7,18 @@ import axios from "axios";
 
 const workArray = [
   {
+    title: "AI Assistant Configuration Panel in Code Composer Studio™",
+    subtitle: 'Texas Instruments',
+    description: "I contributed to the AI integration by building a configuration UI for AI agents, enabling users to manage credentials, models, and MCP servers, automating and simplifying agent setup.",
+    path: "/ti"
+  }, 
+  {
+    title: 'Open Source',
+    subtitle: 'Eclipse Theia',
+    description: 'Eclipse Theia is a cloud & desktop IDE framework implemented in TypeScript.',
+    contributionsUrl: 'https://github.com/eclipse-theia/theia/commits/master/?author=sophiali23'
+  },
+  {
     title: "Community Champions",
     subtitle: "MongoDB",
     description: "I supported the expansion of MongoDB's Community Champions program globally by building a landing page, Champion profile pages and an application form.",
