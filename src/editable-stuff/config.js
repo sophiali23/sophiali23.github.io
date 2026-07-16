@@ -47,7 +47,7 @@ const about = {
   imageSize: 375,
   message:
     "Hi! I'm a University of Waterloo graduate and software engineer with over 5 years of professional experience. I currently work at Texas Instruments, and I have a strong passion for creating great UX. I previously worked for Meta full time and prior to that, I completed software engineering internships at MongoDB, Facebook, PagerDuty, Wattpad, and a couple startups. In my free time, I love to do barre, play pickleball, travel, and spend time with my cat.",
-  resume: "https://drive.google.com/file/d/1LbPojQ_u5JXwFnXsk0GXaFvJEuRxU5FU/view?usp=sharing",
+  resume: "https://drive.google.com/file/d/1rQI-JcVsly1bhb_c-S8ZPM5fBM9bC3Ok/view?usp=sharing",
 };
 
 const work = {
