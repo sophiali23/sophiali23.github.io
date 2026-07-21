@@ -22,6 +22,7 @@ const workArray = [
     title: "Community Champions",
     subtitle: "MongoDB",
     description: "I supported the expansion of MongoDB's Community Champions program globally by building a landing page, Champion profile pages and an application form.",
+    contributionsUrl: "https://github.com/mongodb/devhub/commits/staging/?author=sophiali23",
     projectUrl: "https://www.mongodb.com/community/forums/champions/",
     url: "https://www.mongodb.com/blog/post/intern-series-making-remote-work-meaningful-meet-sophia-li",
   },

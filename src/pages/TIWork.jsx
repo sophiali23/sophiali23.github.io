@@ -35,6 +35,10 @@ const StyledH2 = styled.div`
 
 const BodyContainer = styled.div`
     display: flex;
+
+    @media (max-width: 900px) {
+        flex-direction: column;
+    }
 `;
 
 const TIWork = () => {
