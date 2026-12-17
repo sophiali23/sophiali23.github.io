@@ -7,7 +7,7 @@ import axios from "axios";
 
 const workArray = [
   {
-    title: "AI Assistant Configuration Panel in Code Composer Studio™",
+    title: "AI Agent Configurations Panel in Code Composer Studio™",
     subtitle: 'Texas Instruments',
     description: "I contributed to the AI integration by building a configuration UI for AI agents, enabling users to manage credentials, models, and MCP servers, automating and simplifying agent setup.",
     path: "/ti"
