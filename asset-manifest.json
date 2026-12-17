@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.778eeed7.css",
-    "main.js": "/static/js/main.0567030b.js",
+    "main.js": "/static/js/main.cffc74c6.js",
     "static/js/787.4b24f717.chunk.js": "/static/js/787.4b24f717.chunk.js",
     "static/media/edit-schedule-colour.gif": "/static/media/edit-schedule-colour.c5d920366af1f87ae52d.gif",
     "static/media/edit-incident-name.gif": "/static/media/edit-incident-name.7d75da58d48c0a9ea2bd.gif",
@@ -14,10 +14,16 @@
     "static/media/paid-stories-onboarding2.png": "/static/media/paid-stories-onboarding2.e894002b6eac7da09ff9.png",
     "static/media/paid-stories-onboarding.png": "/static/media/paid-stories-onboarding.b55cab92f13ca6ff959c.png",
     "static/media/paid-stories-onboarding3.png": "/static/media/paid-stories-onboarding3.12b582ed26a6edda0b26.png",
+    "static/media/ccs-ai-config-skills.png": "/static/media/ccs-ai-config-skills.68043a85f84c6c0ea3ef.png",
     "static/media/inkling.png": "/static/media/inkling.2de4765bb60143f898f1.png",
+    "static/media/ccs-ai-config-general.png": "/static/media/ccs-ai-config-general.9e7fdf0c41b2f42eb36d.png",
+    "static/media/ccs-ai-config-setup.png": "/static/media/ccs-ai-config-setup.30bad814dee421d4d570.png",
     "static/media/service-details-dark.png": "/static/media/service-details-dark.306bdc33f8e605c8cd25.png",
     "static/media/service-details-light.png": "/static/media/service-details-light.9ade8f5f129e224872cf.png",
     "static/media/pagerduty.png": "/static/media/pagerduty.8a36f2375c290961f780.png",
+    "static/media/ccs-ai-config-setup-2.png": "/static/media/ccs-ai-config-setup-2.bbe644fe38bacfeb4abe.png",
+    "static/media/ccs-ai-config-api.png": "/static/media/ccs-ai-config-api.19986e5b84d5a283ad3a.png",
+    "static/media/ccs-ai-config-mcp.png": "/static/media/ccs-ai-config-mcp.82b25466faedc016ea41.png",
     "static/media/edit-incident-name.png": "/static/media/edit-incident-name.f266ce1b4fe73cf8dd48.png",
     "static/media/wattpad.png": "/static/media/wattpad.c6a188b0b20ee39d0745.png",
     "static/media/colours1.png": "/static/media/colours1.d61b2fc6f8dbca163cde.png",
@@ -25,15 +31,14 @@
     "static/media/colours2.png": "/static/media/colours2.0c7fbdb8a752f26268c6.png",
     "static/media/mongodb.png": "/static/media/mongodb.df04c76e5c77f6bb87c0.png",
     "static/media/facebook.png": "/static/media/facebook.f3b843f3697e5e8c6375.png",
-    "static/media/ccs-ai-configuration.png": "/static/media/ccs-ai-configuration.dc078aca4a82ddff002f.png",
     "static/media/ti.png": "/static/media/ti.1fefdd3b9d43fe153540.png",
     "index.html": "/index.html",
     "main.778eeed7.css.map": "/static/css/main.778eeed7.css.map",
-    "main.0567030b.js.map": "/static/js/main.0567030b.js.map",
+    "main.cffc74c6.js.map": "/static/js/main.cffc74c6.js.map",
     "787.4b24f717.chunk.js.map": "/static/js/787.4b24f717.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.778eeed7.css",
-    "static/js/main.0567030b.js"
+    "static/js/main.cffc74c6.js"
   ]
 }
